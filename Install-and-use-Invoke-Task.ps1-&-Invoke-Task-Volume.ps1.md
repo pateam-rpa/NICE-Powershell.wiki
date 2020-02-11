@@ -9,7 +9,7 @@ In case of tight security, make sure SYSTEM has the permissions to read and exec
 2. If this is the first time creating a task, to keep things organized, create a new folder under 'Task Scheduler Library' called 'Invokers'
 3. After creating the folder, open it, and click 'Create Task...' (not 'Create Basic Task...)
 4. Give it a name, e.g. which process will this invoke.
-5. Under security options click 'Change User or Group...', in the new window type 'SYSTEM' and click ok, this should set the user account to be used to NT AUTHORITY\SYSTEM.
+5. Under security options click 'Change User or Group...', in the new window type 'SYSTEM' and click ok, this should set the user account to be used to NT AUTHORITY\SYSTEM. Alternative: Use a service account.
 6. Go to the triggers tab and click New.
 7. For example add a task to begin on a schedule with the following parameters:
 * Weekly
